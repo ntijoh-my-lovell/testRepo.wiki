@@ -1,7 +1,7 @@
-##Simple documentation about the database schema for Yabs
+## Simple documentation about the database schema for Yabs
 
 
-###Books
+### Books
 - title_id : integer
 - barcode : text
 - condition : text
