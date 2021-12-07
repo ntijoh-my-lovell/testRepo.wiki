@@ -18,18 +18,26 @@
 - updated_at : datetime
 - user_id : integer
 
+###Reviews
+- score : integer
+- review : text
+- created_at : datetime
+- updated_at : datetime
+- user_id : text
+- title_id : integer
 
-  - uid
-  - google_token
-  - name
-  - photo_path
-- Roles
-  - title
-- Role belongs to User
-
+###Users
+- uid : bigint
+- name : text
+- email : text
+- klass : text
+- role : integer
+- google_token : text
+- photo_path : text
+- created_at : datetime
+- updated_at : datetime
 
 ### Barcode UID
-
 - Barcode 
 
 The Barcode exists of a UID of 10 Numbers 
