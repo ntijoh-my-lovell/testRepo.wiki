@@ -1,7 +1,7 @@
 ## Simple documentation about the database schema for Yabs
 
 
-### Books
+### Books table
 - title_id : integer
 - barcode : text
 - condition : text
@@ -10,7 +10,7 @@
 - notes : text
 - availability : boolean
 
-### Cards
+### Cards table
 - uid : integer
 - expiration_date : datetime
 - status : text
@@ -18,25 +18,45 @@
 - updated_at : datetime
 - user_id : integer
 
-### Loans 
+### Loans table
 - loaned_by_id : integer
 - lent_by_id : integer
 - created_at : datetime
 - updated_at : datetime
 
-### Responsebilities
+### Responsebilities table
 - subject_id : integer
 - user_id : integer
 - created_at : datetime
 - updated_at : datetime
 
-### Reviews
+### Reviews table
 - score : integer
 - review : text
 - created_at : datetime
 - updated_at : datetime
 - user_id : text
 - title_id : integer
+
+### Subjects table
+- name : text
+- created_at : datetime
+- updated_at : datetime
+
+### Titles table
+- name : text
+- isbn : text
+- cost : integer
+- title_type : text
+- created_at : datetime
+- updated_at : datetime
+- description : text
+- authors : text
+- cover : text
+- page_count : decimal
+- published_date : text
+- subject_id : integer
+
 
 ### Users
 - uid : bigint
