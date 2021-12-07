@@ -1,8 +1,13 @@
-Simple documentation about the database structure for Yabs
+##Simple documentation about the database schema for Yabs
 
-## Database schema
 
-- Users
+###Books
+> title_id
+> barcode
+> condition
+> 
+
+
   - uid
   - google_token
   - name
