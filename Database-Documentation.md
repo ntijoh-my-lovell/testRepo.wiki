@@ -9,8 +9,8 @@
 - updated_at : datetime
 - notes : text
 - availability : boolean
-- [barcode] : unique index
-- [title_id] : index
+_- [barcode] : unique index_
+_- [title_id] : index_
 
 ### Cards table
 - uid : integer
@@ -19,8 +19,8 @@
 - created_at : datetime
 - updated_at : datetime
 - user_id : integer
-- [uid] : unique index
-- [user_id] : index
+_- [uid] : unique index_
+_- [user_id] : index_
 
 ### Loans table
 - loaned_by_id : integer
