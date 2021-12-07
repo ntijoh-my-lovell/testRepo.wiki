@@ -18,6 +18,18 @@
 - updated_at : datetime
 - user_id : integer
 
+### Loans 
+- loaned_by_id : integer
+- lent_by_id : integer
+- created_at : datetime
+- updated_at : datetime
+
+### Responsebilities
+- subject_id : integer
+- user_id : integer
+- created_at : datetime
+- updated_at : datetime
+
 ### Reviews
 - score : integer
 - review : text
