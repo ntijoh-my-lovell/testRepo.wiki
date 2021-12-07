@@ -4,7 +4,7 @@
 ###Books
 > title_id
 > barcode
-> condition
+condition
 > 
 
 
