@@ -10,7 +10,7 @@
 - notes : text
 - availability : boolean
 
-###Cards
+### Cards
 - uid : integer
 - expiration_date : datetime
 - status : text
@@ -18,7 +18,7 @@
 - updated_at : datetime
 - user_id : integer
 
-###Reviews
+### Reviews
 - score : integer
 - review : text
 - created_at : datetime
@@ -26,7 +26,7 @@
 - user_id : text
 - title_id : integer
 
-###Users
+### Users
 - uid : bigint
 - name : text
 - email : text
