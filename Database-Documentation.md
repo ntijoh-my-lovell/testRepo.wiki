@@ -9,10 +9,11 @@
 - updated_at : datetime
 - notes : text
 - availability : boolean
---
+
 - [barcode] : unique index
 - [title_id] : index
 
+------
 ### Cards table
 - uid : integer
 - expiration_date : datetime
@@ -20,22 +21,34 @@
 - created_at : datetime
 - updated_at : datetime
 - user_id : integer
-------
+
 - [uid] : unique index
 - [user_id] : index
 
+------
 ### Loans table
 - loaned_by_id : integer
 - lent_by_id : integer
+- book_id : text
+- returned_at : date
 - created_at : datetime
 - updated_at : datetime
 
+- [book_id] : index
+- [loaned_by_id] : index
+- [lent_by_id] : index
+
+------
 ### Responsebilities table
 - subject_id : integer
 - user_id : integer
 - created_at : datetime
 - updated_at : datetime
 
+- [subject_id] : index 
+- [user_id] : index
+
+------
 ### Reviews table
 - score : integer
 - review : text
@@ -44,11 +57,16 @@
 - user_id : text
 - title_id : integer
 
+- [title_id] : index 
+- [user_id] : index
+
+------
 ### Subjects table
 - name : text
 - created_at : datetime
 - updated_at : datetime
 
+------
 ### Titles table
 - name : text
 - isbn : text
@@ -63,8 +81,10 @@
 - published_date : text
 - subject_id : integer
 
+- [subject_id] : index 
 
-### Users
+------
+### Users table
 - uid : bigint
 - name : text
 - email : text
@@ -74,6 +94,8 @@
 - photo_path : text
 - created_at : datetime
 - updated_at : datetime
+
+- [uid] : unique index
 
 ### Barcode UID
 - Barcode 
