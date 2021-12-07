@@ -1,0 +1,1 @@
+Simple documentation about the database structure for Yabs
