@@ -5,8 +5,6 @@
 > title_id
 > barcode
 condition
-> 
-
 
   - uid
   - google_token
