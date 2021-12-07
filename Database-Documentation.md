@@ -1,1 +1,25 @@
 Simple documentation about the database structure for Yabs
+
+## Database schema
+
+- Users
+  - uid
+  - google_token
+  - name
+  - photo_path
+- Roles
+  - title
+- Role belongs to User
+
+
+### Barcode UID
+
+- Barcode 
+
+The Barcode exists of a UID of 10 Numbers 
+
+Ex `18-37623845` 
+
+![](https://i.imgur.com/GTFFXDY.gif)
+
+In this the first two Numbers are the year which it was created and the 8 last digits are the last digits of the users Google-Token
