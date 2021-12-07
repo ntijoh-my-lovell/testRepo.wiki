@@ -9,7 +9,7 @@
 - updated_at : datetime
 - notes : text
 - availability : boolean
-------
+--
 - [barcode] : unique index
 - [title_id] : index
 
