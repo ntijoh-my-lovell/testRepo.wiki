@@ -37,6 +37,7 @@ Man ska kunna
 - [ ]  Ta bort användares kort och information.
 - [ ]  Spärra lånekort och därav göra så att kort och användare inte är samma tabell i databasen.
 
+-----
 ### Kurslitteraturutlåning
 
 Varje år försvinner kurslitteratur för stora belopp vid NTI Johanneberg. För att förhindra detta vill skolan ha ett system som håller koll på
@@ -83,6 +84,7 @@ Systemet ska även kunna
 - [ ] Sammanställa information för generering av utskick av återbetalningsanmodan.
 - [ ] Ta fram statistik kring böcker som kan vara relevant såsom historika lån.
 
+-----
 ### Biblioteksystem
 https://github.com/itggot-TE4/Yabs/wiki/Biblioteksystem 
 
@@ -110,6 +112,7 @@ En **administratör** (personal) ska kunna:
 - [ ] Sammanställa information för generering av utskick av återbetalningsanmodan.
 - [ ] Ta fram statistik kring böcker som kan vara relevant.
 
+-----
 ## Resurser
 
 [Awesome Ruby](https://github.com/markets/awesome-ruby)
