@@ -86,7 +86,6 @@ Systemet ska även kunna
 
 -----
 ### Biblioteksystem
-https://github.com/itggot-TE4/Yabs/wiki/Biblioteksystem 
 
 Bibliotekssystemet ska användas för låta elever och personal låna ut böcker från skolans bibliotek till sig själva.
 
