@@ -1,5 +1,8 @@
 ## Simple documentation about the database schema for Yabs
 
+### ER Diagram for database
+![erd yabs](https://cdn.discordapp.com/attachments/496272973402210336/918439564853518346/erd-yabs.png)
+-----
 ### Books table
 - title_id : integer
 - barcode : text
@@ -95,9 +98,6 @@
 - updated_at : datetime
 
 - [uid] : unique index
-
-### ER Diagram for database
-![erd yabs](https://cdn.discordapp.com/attachments/496272973402210336/918439564853518346/erd-yabs.png)
 
 -----
 ### Barcode UID
