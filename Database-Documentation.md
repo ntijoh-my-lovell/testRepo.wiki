@@ -96,7 +96,7 @@
 
 - [uid] : unique index
 
-###ER Diagram for database
+### ER Diagram for database
 ![erd yabs](https://cdn.discordapp.com/attachments/496272973402210336/918439564853518346/erd-yabs.png)
 
 -----
