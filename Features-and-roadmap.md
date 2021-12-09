@@ -88,22 +88,23 @@ https://github.com/itggot-TE4/Yabs/wiki/Biblioteksystem
 
 Bibliotekssystemet ska användas för låta elever och personal låna ut böcker från skolans bibliotek till sig själva.
 
-En administratör (personal) ska kunna:
+En **administratör** (personal) ska kunna:
 
-- [x]  Registrera titlar med lämplig information. Här underlättar det med en integration med t.ex. googles isbn-api.
-- [x]  Registrera böcker (även dessa böcker kommer ha en unik streckkod).
-- [x]  Se status på aktuella lån osv.
-- [ ]  Markera böcker som borttappade/förstörda/avskrivna.
+ - [x] Registrera titlar med lämplig information. Här underlättar det med en integration med t.ex. googles isbn-api.
+ - [x] Registrera böcker (även dessa böcker kommer ha en unik streckkod).
+ - [ ] Se status på aktuella lån.
+ - [ ] Markera böcker som borttappade/förstörda/avskrivna.
 
-Samtliga användare ska kunna:
+**Samtliga användare** ska kunna:
 
-- [ ]  Söka bland titlar och böcker.
-- [ ]  Se lånestatus på en specifik bok.
-- [x]  Se sina lån.
-- [ ]  Låna och lämna tillbaks böcker.
-- [ ]  Ge varje bok ett kort betyg.
+ - [x] Söka bland titlar och böcker.
+ - [ ] Se lånestatus på en specifik bok.
+ - [x] Se sina lån. "För att kunna se sina lån måste användaren vara inloggad på google med ett konto som har ett lån." 
+ - [ ] Låna böcker.
+ - [x] Lämna tillbaka böcker.
+ - [ ] Ge varje bok ett kort betyg.
 
-Systemet ska även kunna
+**Systemet** ska även kunna
 
 - [ ] skicka ut påminnelser om återlämning.
 - [ ] Sammanställa information för generering av utskick av återbetalningsanmodan.
